@@ -111,7 +111,7 @@ export function CommandCenter() {
 
               <TransactionFeed
                 transactions={transactions}
-                selectedId={selected}
+                selectedId={selected ? selected.id : null}
                 onReplay={setSelected}
                 onSystemState={handleSystemState}
               />
