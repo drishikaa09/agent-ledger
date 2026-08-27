@@ -75,9 +75,7 @@ export function TransactionCard({
         <motion.div
           className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           style={{
-            background: `radial-gradient(200px circle at ${lightX.get()} ${lightY.get()}, color-mix(in oklab, ${color} 12%, transparent), transparent 70%)`,
-            backgroundPositionX: lightX,
-            backgroundPositionY: lightY,
+            background: useMotionTemplate`radial-gradient(240px circle at ${lightX} ${lightY}, color-mix(in oklab, ${color} 14%, transparent), transparent 70%)`,
           }}
         />
         {/* verdict edge light */}
