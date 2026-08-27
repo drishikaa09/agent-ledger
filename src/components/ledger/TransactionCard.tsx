@@ -1,4 +1,10 @@
-import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import {
+  motion,
+  useMotionTemplate,
+  useMotionValue,
+  useSpring,
+  useTransform,
+} from "framer-motion";
 import { AnimatePresence } from "framer-motion";
 import type { MouseEvent } from "react";
 import type { Transaction } from "@/data/mockTransactions";
