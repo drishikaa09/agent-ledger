@@ -64,7 +64,7 @@ function SemanticLayer({ semantic }: { semantic: ReplayData["semantic"] }) {
       style={{ boxShadow: `0 0 40px -26px ${color}, var(--shadow-panel)` }}
     >
       <div className="flex items-center justify-between">
-        <h4 className="font-mono text-xs tracking-[0.26em]">SEMANTIC LAYER</h4>
+        <h4 className="font-mono text-xs tracking-[0.26em] mr-4">SEMANTIC LAYER</h4>
         <span className="text-mono-label">MODEL-INTERPRETED</span>
       </div>
       <div className="mt-4 flex items-center justify-between rounded-sm border border-border/70 px-3 py-2">
