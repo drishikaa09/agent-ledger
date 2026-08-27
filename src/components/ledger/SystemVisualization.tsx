@@ -167,6 +167,8 @@ export function SystemVisualization({ activeVerdict, evaluating, label }: Props)
               {active && (
                 <motion.circle
                   r={3.5}
+                  cx={0}
+                  cy={0}
                   fill={color}
                   initial={{ offsetDistance: "0%", opacity: 0 }}
                   animate={{ offsetDistance: "100%", opacity: [0, 1, 1, 0] }}
