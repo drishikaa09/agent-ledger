@@ -203,7 +203,7 @@ export function SystemVisualization({ activeVerdict, evaluating, label }: Props)
         })}
       </svg>
 
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center">
+      <div className="pointer-events-none flex justify-center pb-4">
         <span className="text-mono-label">
           {label ?? "AGENT → LEDGER → TRANSACTION"}
         </span>
