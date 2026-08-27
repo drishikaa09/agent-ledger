@@ -79,13 +79,14 @@ export function SystemVisualization({ activeVerdict, evaluating, label }: Props)
         <motion.circle
           r={3}
           fill="var(--signal)"
-          initial={{ opacity: 0 }}
+          cx={400}
+          cy={56}
+          initial={{ opacity: 0, y: 0 }}
           animate={{
-            cy: [56, core.y - 64],
+            y: [0, core.y - 120],
             opacity: [0, 1, 0],
           }}
           transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-          cx={400}
           style={{ filter: "drop-shadow(0 0 6px var(--signal))" }}
         />
 
