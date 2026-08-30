@@ -107,7 +107,7 @@ export function ReplayView({
               label={`ROUTED · ${replay.id}`}
             />
           </div>
-          <AuditTrail events={replay.audit} onIntegrityChange={setIntegrityOk} />
+          <AuditTrail events={replay.audit} txnId={replay.id} onIntegrityChange={setIntegrityOk} />
         </div>
       </div>
     </motion.div>

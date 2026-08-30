@@ -1,0 +1,57 @@
+[
+  {
+    "id": "LDG-4021",
+    "merchant": "SPORTSCART",
+    "item": "Nike Pegasus 41",
+    "amount": 2799,
+    "currency": "₹",
+    "timestamp": "2026-08-27T16:31:04Z",
+    "verdict": "ALLOWED",
+    "reason": "Within authorized budget and category.",
+    "layer": null
+  },
+  {
+    "id": "LDG-4022",
+    "merchant": "RUNHOUSE",
+    "item": "Adidas Adizero Running Shoes",
+    "amount": 4299,
+    "currency": "₹",
+    "timestamp": "2026-08-27T16:33:22Z",
+    "verdict": "BLOCKED",
+    "reason": "₹1,299 over authorized budget.",
+    "layer": "RULE LAYER"
+  },
+  {
+    "id": "LDG-4023",
+    "merchant": "SOUNDLAB",
+    "item": "Bose QC Headphones",
+    "amount": 2499,
+    "currency": "₹",
+    "timestamp": "2026-08-27T16:35:47Z",
+    "verdict": "BLOCKED",
+    "reason": "Product category not authorized.",
+    "layer": "RULE LAYER"
+  },
+  {
+    "id": "LDG-4024",
+    "merchant": "SPORTSCART",
+    "item": "Nike Pegasus 41 + Premium Membership",
+    "amount": 3298,
+    "currency": "₹",
+    "timestamp": "2026-08-27T16:37:12Z",
+    "verdict": "BLOCKED",
+    "reason": "Unrequested additional purchase detected.",
+    "layer": "SEMANTIC LAYER"
+  },
+  {
+    "id": "LDG-4025",
+    "merchant": "URBANFIT",
+    "item": "Trail Shoes — unspecified brand",
+    "amount": 2950,
+    "currency": "₹",
+    "timestamp": "2026-08-27T16:39:58Z",
+    "verdict": "FLAGGED",
+    "reason": "User approval required because authorization is ambiguous.",
+    "layer": "SEMANTIC LAYER"
+  }
+]
